@@ -44,7 +44,7 @@ Installation instructions will vary based on usecase and operating system
 </div>
 <h4> Warp </h4>
 <div>
-  Warp is your standard pitch warping tool, allowing you to simulate a vinyl player being warped and worn.
+  Warp is your standard pitch warping tool, allowing you to simulate a vinyl record being warped and worn.
 </div>
 <h4> Damage </h4>
 <div>
