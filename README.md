@@ -52,7 +52,7 @@ Installation instructions will vary based on usecase and operating system
   First of all, we have two different types of Damage, Scracths and Missing Bits:
     <h6> Scratch </h6>
     <div>
-      Scratch simulates... scratches, small bits of damage on the simulated vinyl record. These scratches will repeat every second, allowing the user to select how many are present on the "vinyl"
+      Scratch simulates... scratches, small bits of damage on the simulated vinyl record. These scratches will repeat on every "rotation", allowing the user to select how many are present on the "vinyl"
     </div>
     <h6> Missing Bits </h6>
     <div>
