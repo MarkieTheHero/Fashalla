@@ -95,6 +95,6 @@ Installation instructions will vary based on usecase and operating system
   Human contributions are 100% welcome and encouraged! If the whole thing could ever be re-written by me or someone else, all the better! But for now, I hope you can enjoy this plugin for what it is.
 <h2> License <i class="fa-solid fa-book-open-reader"></i></h2>
   <div>
-    This software is under the GPLv2 license, as I wanna allow as much freedom as possible, without the risks associated with BSD and MIT-licenses. But I don't really wanna be a stickler overall. Just follow he license, it's pretty allowable and if there's a commonplace use that isnt outlined there, like stuff revolving around YouTube videos, then go for it.
+    This software is under the GPLv2 license, as I wanna allow as much freedom as possible, without the risks associated with BSD and MIT-licenses. But I don't really wanna be a stickler overall. Just follow the license, it's pretty free and if there's a commonplace use that isnt outlined there, like stuff revolving around YouTube videos, then go for it.
   </div>
 </div>
